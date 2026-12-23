@@ -1,0 +1,1 @@
+{"name":"capeload-digital","private":true,"type":"module","scripts":{"build":"python build.py","live":"python build.py --live"},"dependencies":{"esbuild":"^0.28.0","gsap":"^3.13.0","lenis":"^1.3.0","matter-js":"^0.20.0","three":"0.170.0"}}

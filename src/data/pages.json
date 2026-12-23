@@ -1,0 +1,884 @@
+{
+"about": {
+"title": "About Us | IT Support Company in Cape Town",
+"desc": "Cape Load Digital is a Cape Town IT support company helping homes and small businesses with Windows, macOS, software, setup and troubleshooting."
+},
+"contact": {
+"title": "Contact Us & Request IT Assistance | Cape Town",
+"desc": "Request IT assistance from Cape Load Digital. WhatsApp, call or send a support request for Windows, Mac, software, setup and troubleshooting help in Cape…"
+},
+"credits": {
+"title": "Image Credits",
+"desc": "Attribution for photographs and screenshots used on the Cape Load Digital website."
+},
+"entertainment": {
+"title": "Xiaomi TV Box Setup Cape Town | R3,000 Installed",
+"desc": "Turn any TV into a smart TV. Xiaomi TV Box S (3rd Gen) 4K Google TV box supplied, delivered and fully set up in Cape Town for R3,000: Netflix, Showmax…"
+},
+"gaming-pcs": {
+"title": "Custom Gaming PC Builds Cape Town",
+"desc": "Custom gaming PCs built for you in Cape Town. We advise on the best RTX 50 / Radeon RX 9000 graphics card, CPU, SSD and case for your budget, then build…"
+},
+"home": {
+"title": "IT Support & Computer Repairs Cape Town",
+"desc": "Fast IT support & computer repairs in Cape Town. Windows & Mac installs, software, Wi-Fi, printers, POS, CCTV, gaming PCs & studio setups. Onsite or remote."
+},
+"service-areas": {
+"title": "IT Support Service Areas | Cape Town & Western Cape Suburbs",
+"desc": "Cape Load Digital provides onsite and remote IT support in 169+ Cape Town and Western Cape suburbs. Find computer help, Windows and Mac support near you."
+},
+"services": {
+"title": "IT Support Services Cape Town | Windows, Mac, Software & Setup",
+"desc": "IT support services in Cape Town: Windows installation, macOS support, software installation, computer setup, Wi-Fi & printer connectivity…"
+},
+"services_cctv-installation": {
+"title": "CCTV & Security Camera Installation Cape Town",
+"desc": "Hikvision CCTV installation in Cape Town. HD and IP cameras, NVR/DVR recorders, night vision and remote viewing on your phone for homes, shops, offices…",
+"h1": "CCTV & Security Camera Installation in Cape Town",
+"lead": "Hikvision CCTV installation in Cape Town. HD and IP cameras, NVR/DVR recorders, night vision and remote viewing on your phone for homes, shops, offices and complexes.",
+"inc": [
+"Site assessment and camera placement plan",
+"Hikvision HD and IP camera installation, indoor and outdoor",
+"Hikvision NVR / DVR recorder setup with enough storage for weeks of footage",
+"Live view and playback on your phone, anywhere",
+"Night vision, motion alerts and PoE cabling",
+"Upgrades of old analogue systems, repairs and maintenance"
+]
+},
+"services_computer-setup": {
+"title": "New Computer Setup Cape Town",
+"desc": "New computer and laptop setup in Cape Town. We transfer your data, install your apps, set up email, printers and backups so your new PC or Mac is ready to…",
+"h1": "New Computer Setup in Cape Town",
+"lead": "New computer and laptop setup in Cape Town. We transfer your data, install your apps, set up email, printers and backups so your new PC or Mac is ready to work.",
+"inc": [
+"New laptop and desktop setup — Windows or Mac",
+"Data transfer from your old computer",
+"Email, accounts and browser bookmarks moved over",
+"Printer, scanner and peripheral setup",
+"Automatic backup configuration",
+"Home office and small office workstation setup"
+]
+},
+"services_device-connectivity": {
+"title": "Device Connectivity Cape Town",
+"desc": "Device connectivity support in Cape Town: Wi-Fi and router setup, printer installation, Bluetooth pairing, external monitors, smart TVs and phone-to-PC…",
+"h1": "Device Connectivity in Cape Town",
+"lead": "Device connectivity support in Cape Town: Wi-Fi and router setup, printer installation, Bluetooth pairing, external monitors, smart TVs and phone-to-PC connections.",
+"inc": [
+"Wi-Fi, router and mesh network setup",
+"Fibre router and connection troubleshooting",
+"Wireless and network printer installation",
+"Bluetooth, headsets, keyboards and mice",
+"Dual monitors, docking stations and projectors",
+"Phone, tablet and smart-TV connections"
+]
+},
+"services_macos-support": {
+"title": "macOS Installation & Support Cape Town",
+"desc": "Apple Mac support in Cape Town: macOS installation, reinstall and upgrades, MacBook and iMac setup, iCloud, Time Machine backups and Mac troubleshooting.",
+"h1": "macOS Installation & Support in Cape Town",
+"lead": "Apple Mac support in Cape Town: macOS installation, reinstall and upgrades, MacBook and iMac setup, iCloud, Time Machine backups and Mac troubleshooting.",
+"inc": [
+"macOS reinstall, recovery and version upgrades",
+"New MacBook, iMac and Mac mini setup and data migration",
+"Apple ID, iCloud, Keychain and Time Machine backup setup",
+"Microsoft Office for Mac and app installs",
+"Printer, scanner and external display setup on Mac",
+"Slow Mac, storage full and kernel panic troubleshooting"
+]
+},
+"services_pos-systems": {
+"title": "Custom POS Systems Cape Town",
+"desc": "Custom POS systems in Cape Town for retail shops, restaurants, cafés, salons and spaza shops. Point-of-sale software, till hardware, stock control and…",
+"h1": "Custom POS Systems in Cape Town",
+"lead": "Custom POS systems in Cape Town for retail shops, restaurants, cafés, salons and spaza shops. Point-of-sale software, till hardware, stock control and sales reporting, set up and supported.",
+"inc": [
+"Custom point-of-sale software built around how your business sells",
+"Retail, restaurant, café, salon and spaza / tuck shop setups",
+"Till hardware: touchscreens, receipt printers, cash drawers and barcode scanners",
+"Card machine integration and cash-up / end-of-day reports",
+"Stock control, low-stock alerts and supplier ordering",
+"Staff logins, cloud backups, training and ongoing support"
+]
+},
+"services_projector-installation": {
+"title": "Projector Installation Cape Town",
+"desc": "Projector and screen installation in Cape Town. Ceiling and wall mounting, cabling, sound and device connections for home cinemas, boardrooms, classrooms…",
+"h1": "Projector Installation in Cape Town",
+"lead": "Projector and screen installation in Cape Town. Ceiling and wall mounting, cabling, sound and device connections for home cinemas, boardrooms, classrooms and churches.",
+"inc": [
+"Advice on projector and screen size for your space",
+"Ceiling or wall mounting and alignment",
+"Projector screen installation",
+"Neat HDMI, power and network cabling",
+"Connect laptops, TV boxes, consoles and sound systems",
+"Picture setup, fault-finding and support"
+]
+},
+"services_remote-support": {
+"title": "Remote IT Support Cape Town",
+"desc": "Fast, secure remote IT support across Cape Town and the Western Cape. Get computer help via secure screen sharing for Windows and Mac — often within the hour.",
+"h1": "Remote IT Support in Cape Town",
+"lead": "Fast, secure remote IT support across Cape Town and the Western Cape. Get computer help via secure screen sharing for Windows and Mac — often within the hour.",
+"inc": [
+"Secure, encrypted remote sessions (you stay in control)",
+"Software fixes, installs and settings changes",
+"Email, Microsoft 365 and account issues",
+"Quick fixes without waiting for a call-out",
+"Ideal for home users, remote workers and small offices",
+"Billed in short blocks — no call-out fee"
+]
+},
+"services_software-installation": {
+"title": "Software Installation Cape Town",
+"desc": "Professional software installation in Cape Town. Microsoft 365, Office, Adobe, antivirus, accounting and business software installed, licensed and configured.",
+"h1": "Software Installation in Cape Town",
+"lead": "Professional software installation in Cape Town. Microsoft 365, Office, Adobe, antivirus, accounting and business software installed, licensed and configured.",
+"inc": [
+"Microsoft 365 / Office installation and activation",
+"Adobe Creative Cloud and Acrobat setup",
+"Antivirus and security software installation",
+"Accounting, POS and business software installs",
+"Browser, email client and cloud storage configuration",
+"Removal of unwanted programs, adware and bloatware"
+]
+},
+"services_sonos-sound-systems": {
+"title": "Sonos & Subwoofer Installation Cape Town",
+"desc": "Sonos sound system and subwoofer installation in Cape Town. Speakers, soundbars and subwoofers mounted, wired, connected to your Wi-Fi and tuned for…",
+"h1": "Sonos & Subwoofer Installation in Cape Town",
+"lead": "Sonos sound system and subwoofer installation in Cape Town. Speakers, soundbars and subwoofers mounted, wired, connected to your Wi-Fi and tuned for homes, offices, shops and restaurants.",
+"inc": [
+"Advice on speakers and placement for your rooms",
+"Sonos speaker and soundbar setup, including multi-room audio",
+"Subwoofer installation, pairing and level tuning",
+"Wall and ceiling mounting with tidy cabling",
+"Wi-Fi checks so music does not drop out",
+"App setup on your phones, plus fault-finding and support"
+]
+},
+"services_troubleshooting": {
+"title": "Troubleshooting & Repairs Cape Town",
+"desc": "Computer troubleshooting and repair help in Cape Town. Virus and malware removal, slow computer fixes, error messages, crashes, data recovery and hardware…",
+"h1": "Troubleshooting & Repairs in Cape Town",
+"lead": "Computer troubleshooting and repair help in Cape Town. Virus and malware removal, slow computer fixes, error messages, crashes, data recovery and hardware diagnostics.",
+"inc": [
+"Virus, malware and pop-up removal",
+"Slow computer diagnosis and speed-up",
+"Error messages, crashes and freezing",
+"Email not sending or syncing",
+"Basic data recovery and backups",
+"Hardware diagnostics and upgrade advice"
+]
+},
+"services_voip": {
+"title": "VoIP Phone Systems Cape Town",
+"desc": "VoIP phone system setup in Cape Town. IP desk phones, extensions, call routing and softphone apps for offices, shops and home businesses, installed and…",
+"h1": "VoIP Phone Systems in Cape Town",
+"lead": "VoIP phone system setup in Cape Town. IP desk phones, extensions, call routing and softphone apps for offices, shops and home businesses, installed and supported.",
+"inc": [
+"Advice on the right setup for your number of users and internet line",
+"IP desk phone and cordless handset installation",
+"Extensions, call transfer, ring groups and voicemail",
+"Softphone apps on laptops and cellphones",
+"Network, router and PoE setup for clear calls",
+"Changes, fault-finding and ongoing support"
+]
+},
+"services_windows-support": {
+"title": "Windows Installation & Support Cape Town",
+"desc": "Windows 11 and Windows 10 installation, reinstall, upgrade and support in Cape Town. Onsite and remote Windows technicians for homes and small businesses.",
+"h1": "Windows Installation & Support in Cape Town",
+"lead": "Windows 11 and Windows 10 installation, reinstall, upgrade and support in Cape Town. Onsite and remote Windows technicians for homes and small businesses.",
+"inc": [
+"Clean Windows 11 or Windows 10 installation with data backed up first",
+"Windows upgrades and fixing failed updates",
+"Driver installation for printers, graphics, audio and Wi-Fi",
+"Blue screen (BSOD), boot loop and startup repair",
+"Slow computer clean-up, startup optimisation and SSD upgrades",
+"Activation, product keys and Microsoft account help"
+]
+},
+"studio-software": {
+"title": "FL Studio, Logic & Cubase Setup | VST Plugins Help",
+"desc": "Studio software help in Cape Town and remotely: FL Studio, Logic Pro, Cubase and Ableton setup, VST plugin installation, drum kits, audio interface…"
+},
+"areas": {
+"athlone": {
+"title": "IT Support & Computer Repairs Athlone",
+"desc": "IT support & computer repairs in Athlone. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"atlantis": {
+"title": "IT Support & Computer Repairs Atlantis",
+"desc": "IT support & computer repairs in Atlantis. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bakoven": {
+"title": "IT Support & Computer Repairs Bakoven",
+"desc": "IT support & computer repairs in Bakoven. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bantry-bay": {
+"title": "IT Support & Computer Repairs Bantry Bay",
+"desc": "IT support & computer repairs in Bantry Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"beaufort-west": {
+"title": "IT Support & Computer Repairs Beaufort West",
+"desc": "IT support & computer repairs in Beaufort West. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"belhar": {
+"title": "IT Support & Computer Repairs Belhar",
+"desc": "IT support & computer repairs in Belhar. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bellville": {
+"title": "IT Support & Computer Repairs Bellville",
+"desc": "IT support & computer repairs in Bellville. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bergvliet": {
+"title": "IT Support & Computer Repairs Bergvliet",
+"desc": "IT support & computer repairs in Bergvliet. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bettys-bay": {
+"title": "IT Support & Computer Repairs Betty's Bay",
+"desc": "IT support & computer repairs in Betty's Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"big-bay": {
+"title": "IT Support & Computer Repairs Big Bay",
+"desc": "IT support & computer repairs in Big Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bishop-lavis": {
+"title": "IT Support & Computer Repairs Bishop Lavis",
+"desc": "IT support & computer repairs in Bishop Lavis. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bishopscourt": {
+"title": "IT Support & Computer Repairs Bishopscourt",
+"desc": "IT support & computer repairs in Bishopscourt. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bloubergstrand": {
+"title": "IT Support & Computer Repairs Bloubergstrand",
+"desc": "IT support & computer repairs in Bloubergstrand. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bo-kaap": {
+"title": "IT Support & Computer Repairs Bo-Kaap",
+"desc": "IT support & computer repairs in Bo-Kaap. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bothasig": {
+"title": "IT Support & Computer Repairs Bothasig",
+"desc": "IT support & computer repairs in Bothasig. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"botrivier": {
+"title": "IT Support & Computer Repairs Botrivier",
+"desc": "IT support & computer repairs in Botrivier. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"brackenfell": {
+"title": "IT Support & Computer Repairs Brackenfell",
+"desc": "IT support & computer repairs in Brackenfell. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"bredasdorp": {
+"title": "IT Support & Computer Repairs Bredasdorp",
+"desc": "IT support & computer repairs in Bredasdorp. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"brooklyn": {
+"title": "IT Support & Computer Repairs Brooklyn",
+"desc": "IT support & computer repairs in Brooklyn. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"burgundy-estate": {
+"title": "IT Support & Computer Repairs Burgundy Estate",
+"desc": "IT support & computer repairs in Burgundy Estate. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"caledon": {
+"title": "IT Support & Computer Repairs Caledon",
+"desc": "IT support & computer repairs in Caledon. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"camps-bay": {
+"title": "IT Support & Computer Repairs Camps Bay",
+"desc": "IT support & computer repairs in Camps Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"cape-town-cbd": {
+"title": "IT Support & Computer Repairs Cape Town CBD",
+"desc": "IT support & computer repairs in Cape Town CBD. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"capri": {
+"title": "IT Support & Computer Repairs Capri",
+"desc": "IT support & computer repairs in Capri. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"century-city": {
+"title": "IT Support & Computer Repairs Century City",
+"desc": "IT support & computer repairs in Century City. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"ceres": {
+"title": "IT Support & Computer Repairs Ceres",
+"desc": "IT support & computer repairs in Ceres. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"claremont": {
+"title": "IT Support & Computer Repairs Claremont",
+"desc": "IT support & computer repairs in Claremont. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"clifton": {
+"title": "IT Support & Computer Repairs Clifton",
+"desc": "IT support & computer repairs in Clifton. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"clovelly": {
+"title": "IT Support & Computer Repairs Clovelly",
+"desc": "IT support & computer repairs in Clovelly. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"constantia": {
+"title": "IT Support & Computer Repairs Constantia",
+"desc": "IT support & computer repairs in Constantia. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"crawford": {
+"title": "IT Support & Computer Repairs Crawford",
+"desc": "IT support & computer repairs in Crawford. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"croydon": {
+"title": "IT Support & Computer Repairs Croydon",
+"desc": "IT support & computer repairs in Croydon. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"darling": {
+"title": "IT Support & Computer Repairs Darling",
+"desc": "IT support & computer repairs in Darling. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"de-waterkant": {
+"title": "IT Support & Computer Repairs De Waterkant",
+"desc": "IT support & computer repairs in De Waterkant. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"delft": {
+"title": "IT Support & Computer Repairs Delft",
+"desc": "IT support & computer repairs in Delft. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"devils-peak": {
+"title": "IT Support & Computer Repairs Devil's Peak",
+"desc": "IT support & computer repairs in Devil's Peak. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"diep-river": {
+"title": "IT Support & Computer Repairs Diep River",
+"desc": "IT support & computer repairs in Diep River. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"durbanville": {
+"title": "IT Support & Computer Repairs Durbanville",
+"desc": "IT support & computer repairs in Durbanville. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"edgemead": {
+"title": "IT Support & Computer Repairs Edgemead",
+"desc": "IT support & computer repairs in Edgemead. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"eerste-river": {
+"title": "IT Support & Computer Repairs Eerste River",
+"desc": "IT support & computer repairs in Eerste River. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"elsies-river": {
+"title": "IT Support & Computer Repairs Elsie's River",
+"desc": "IT support & computer repairs in Elsie's River. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"fernwood": {
+"title": "IT Support & Computer Repairs Fernwood",
+"desc": "IT support & computer repairs in Fernwood. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"firgrove": {
+"title": "IT Support & Computer Repairs Firgrove",
+"desc": "IT support & computer repairs in Firgrove. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"fish-hoek": {
+"title": "IT Support & Computer Repairs Fish Hoek",
+"desc": "IT support & computer repairs in Fish Hoek. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"foreshore": {
+"title": "IT Support & Computer Repairs Foreshore",
+"desc": "IT support & computer repairs in Foreshore. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"franschhoek": {
+"title": "IT Support & Computer Repairs Franschhoek",
+"desc": "IT support & computer repairs in Franschhoek. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"fresnaye": {
+"title": "IT Support & Computer Repairs Fresnaye",
+"desc": "IT support & computer repairs in Fresnaye. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"gansbaai": {
+"title": "IT Support & Computer Repairs Gansbaai",
+"desc": "IT support & computer repairs in Gansbaai. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"gardens": {
+"title": "IT Support & Computer Repairs Gardens",
+"desc": "IT support & computer repairs in Gardens. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"george": {
+"title": "IT Support & Computer Repairs George",
+"desc": "IT support & computer repairs in George. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"goodwood": {
+"title": "IT Support & Computer Repairs Goodwood",
+"desc": "IT support & computer repairs in Goodwood. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"gordons-bay": {
+"title": "IT Support & Computer Repairs Gordon's Bay",
+"desc": "IT support & computer repairs in Gordon's Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"grabouw": {
+"title": "IT Support & Computer Repairs Grabouw",
+"desc": "IT support & computer repairs in Grabouw. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"grassy-park": {
+"title": "IT Support & Computer Repairs Grassy Park",
+"desc": "IT support & computer repairs in Grassy Park. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"great-brak-river": {
+"title": "IT Support & Computer Repairs Great Brak River",
+"desc": "IT support & computer repairs in Great Brak River. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"green-point": {
+"title": "IT Support & Computer Repairs Green Point",
+"desc": "IT support & computer repairs in Green Point. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"gugulethu": {
+"title": "IT Support & Computer Repairs Gugulethu",
+"desc": "IT support & computer repairs in Gugulethu. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"hanover-park": {
+"title": "IT Support & Computer Repairs Hanover Park",
+"desc": "IT support & computer repairs in Hanover Park. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"harfield-village": {
+"title": "IT Support & Computer Repairs Harfield Village",
+"desc": "IT support & computer repairs in Harfield Village. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"hartenbos": {
+"title": "IT Support & Computer Repairs Hartenbos",
+"desc": "IT support & computer repairs in Hartenbos. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"heathfield": {
+"title": "IT Support & Computer Repairs Heathfield",
+"desc": "IT support & computer repairs in Heathfield. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"heritage-park": {
+"title": "IT Support & Computer Repairs Heritage Park",
+"desc": "IT support & computer repairs in Heritage Park. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"hermanus": {
+"title": "IT Support & Computer Repairs Hermanus",
+"desc": "IT support & computer repairs in Hermanus. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"higgovale": {
+"title": "IT Support & Computer Repairs Higgovale",
+"desc": "IT support & computer repairs in Higgovale. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"hout-bay": {
+"title": "IT Support & Computer Repairs Hout Bay",
+"desc": "IT support & computer repairs in Hout Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"kalk-bay": {
+"title": "IT Support & Computer Repairs Kalk Bay",
+"desc": "IT support & computer repairs in Kalk Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"kenilworth": {
+"title": "IT Support & Computer Repairs Kenilworth",
+"desc": "IT support & computer repairs in Kenilworth. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"kenridge": {
+"title": "IT Support & Computer Repairs Kenridge",
+"desc": "IT support & computer repairs in Kenridge. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"khayelitsha": {
+"title": "IT Support & Computer Repairs Khayelitsha",
+"desc": "IT support & computer repairs in Khayelitsha. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"killarney-gardens": {
+"title": "IT Support & Computer Repairs Killarney Gardens",
+"desc": "IT support & computer repairs in Killarney Gardens. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"kirstenhof": {
+"title": "IT Support & Computer Repairs Kirstenhof",
+"desc": "IT support & computer repairs in Kirstenhof. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"klapmuts": {
+"title": "IT Support & Computer Repairs Klapmuts",
+"desc": "IT support & computer repairs in Klapmuts. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"kleinmond": {
+"title": "IT Support & Computer Repairs Kleinmond",
+"desc": "IT support & computer repairs in Kleinmond. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"knysna": {
+"title": "IT Support & Computer Repairs Knysna",
+"desc": "IT support & computer repairs in Knysna. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"kommetjie": {
+"title": "IT Support & Computer Repairs Kommetjie",
+"desc": "IT support & computer repairs in Kommetjie. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"kraaifontein": {
+"title": "IT Support & Computer Repairs Kraaifontein",
+"desc": "IT support & computer repairs in Kraaifontein. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"kuils-river": {
+"title": "IT Support & Computer Repairs Kuils River",
+"desc": "IT support & computer repairs in Kuils River. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"lakeside": {
+"title": "IT Support & Computer Repairs Lakeside",
+"desc": "IT support & computer repairs in Lakeside. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"langa": {
+"title": "IT Support & Computer Repairs Langa",
+"desc": "IT support & computer repairs in Langa. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"langebaan": {
+"title": "IT Support & Computer Repairs Langebaan",
+"desc": "IT support & computer repairs in Langebaan. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"lansdowne": {
+"title": "IT Support & Computer Repairs Lansdowne",
+"desc": "IT support & computer repairs in Lansdowne. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"llandudno": {
+"title": "IT Support & Computer Repairs Llandudno",
+"desc": "IT support & computer repairs in Llandudno. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"macassar": {
+"title": "IT Support & Computer Repairs Macassar",
+"desc": "IT support & computer repairs in Macassar. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"malmesbury": {
+"title": "IT Support & Computer Repairs Malmesbury",
+"desc": "IT support & computer repairs in Malmesbury. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"manenberg": {
+"title": "IT Support & Computer Repairs Manenberg",
+"desc": "IT support & computer repairs in Manenberg. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"marina-da-gama": {
+"title": "IT Support & Computer Repairs Marina da Gama",
+"desc": "IT support & computer repairs in Marina da Gama. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"meadowridge": {
+"title": "IT Support & Computer Repairs Meadowridge",
+"desc": "IT support & computer repairs in Meadowridge. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"melkbosstrand": {
+"title": "IT Support & Computer Repairs Melkbosstrand",
+"desc": "IT support & computer repairs in Melkbosstrand. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"milnerton": {
+"title": "IT Support & Computer Repairs Milnerton",
+"desc": "IT support & computer repairs in Milnerton. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"mitchells-plain": {
+"title": "IT Support & Computer Repairs Mitchells Plain",
+"desc": "IT support & computer repairs in Mitchells Plain. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"montagu": {
+"title": "IT Support & Computer Repairs Montagu",
+"desc": "IT support & computer repairs in Montagu. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"montague-gardens": {
+"title": "IT Support & Computer Repairs Montague Gardens",
+"desc": "IT support & computer repairs in Montague Gardens. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"monte-vista": {
+"title": "IT Support & Computer Repairs Monte Vista",
+"desc": "IT support & computer repairs in Monte Vista. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"mossel-bay": {
+"title": "IT Support & Computer Repairs Mossel Bay",
+"desc": "IT support & computer repairs in Mossel Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"mouille-point": {
+"title": "IT Support & Computer Repairs Mouille Point",
+"desc": "IT support & computer repairs in Mouille Point. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"mowbray": {
+"title": "IT Support & Computer Repairs Mowbray",
+"desc": "IT support & computer repairs in Mowbray. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"muizenberg": {
+"title": "IT Support & Computer Repairs Muizenberg",
+"desc": "IT support & computer repairs in Muizenberg. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"newlands": {
+"title": "IT Support & Computer Repairs Newlands",
+"desc": "IT support & computer repairs in Newlands. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"noordhoek": {
+"title": "IT Support & Computer Repairs Noordhoek",
+"desc": "IT support & computer repairs in Noordhoek. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"oakdale": {
+"title": "IT Support & Computer Repairs Oakdale",
+"desc": "IT support & computer repairs in Oakdale. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"observatory": {
+"title": "IT Support & Computer Repairs Observatory",
+"desc": "IT support & computer repairs in Observatory. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"ocean-view": {
+"title": "IT Support & Computer Repairs Ocean View",
+"desc": "IT support & computer repairs in Ocean View. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"onrus": {
+"title": "IT Support & Computer Repairs Onrus",
+"desc": "IT support & computer repairs in Onrus. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"oranjezicht": {
+"title": "IT Support & Computer Repairs Oranjezicht",
+"desc": "IT support & computer repairs in Oranjezicht. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"ottery": {
+"title": "IT Support & Computer Repairs Ottery",
+"desc": "IT support & computer repairs in Ottery. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"oudtshoorn": {
+"title": "IT Support & Computer Repairs Oudtshoorn",
+"desc": "IT support & computer repairs in Oudtshoorn. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"paarden-eiland": {
+"title": "IT Support & Computer Repairs Paarden Eiland",
+"desc": "IT support & computer repairs in Paarden Eiland. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"paarl": {
+"title": "IT Support & Computer Repairs Paarl",
+"desc": "IT support & computer repairs in Paarl. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"panorama": {
+"title": "IT Support & Computer Repairs Panorama",
+"desc": "IT support & computer repairs in Panorama. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"parklands": {
+"title": "IT Support & Computer Repairs Parklands",
+"desc": "IT support & computer repairs in Parklands. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"parow": {
+"title": "IT Support & Computer Repairs Parow",
+"desc": "IT support & computer repairs in Parow. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"pelican-park": {
+"title": "IT Support & Computer Repairs Pelican Park",
+"desc": "IT support & computer repairs in Pelican Park. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"philippi": {
+"title": "IT Support & Computer Repairs Philippi",
+"desc": "IT support & computer repairs in Philippi. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"pinelands": {
+"title": "IT Support & Computer Repairs Pinelands",
+"desc": "IT support & computer repairs in Pinelands. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"plattekloof": {
+"title": "IT Support & Computer Repairs Plattekloof",
+"desc": "IT support & computer repairs in Plattekloof. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"plettenberg-bay": {
+"title": "IT Support & Computer Repairs Plettenberg Bay",
+"desc": "IT support & computer repairs in Plettenberg Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"plumstead": {
+"title": "IT Support & Computer Repairs Plumstead",
+"desc": "IT support & computer repairs in Plumstead. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"pniel": {
+"title": "IT Support & Computer Repairs Pniel",
+"desc": "IT support & computer repairs in Pniel. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"pringle-bay": {
+"title": "IT Support & Computer Repairs Pringle Bay",
+"desc": "IT support & computer repairs in Pringle Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"protea-heights": {
+"title": "IT Support & Computer Repairs Protea Heights",
+"desc": "IT support & computer repairs in Protea Heights. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"rawsonville": {
+"title": "IT Support & Computer Repairs Rawsonville",
+"desc": "IT support & computer repairs in Rawsonville. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"retreat": {
+"title": "IT Support & Computer Repairs Retreat",
+"desc": "IT support & computer repairs in Retreat. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"richwood": {
+"title": "IT Support & Computer Repairs Richwood",
+"desc": "IT support & computer repairs in Richwood. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"riversdale": {
+"title": "IT Support & Computer Repairs Riversdale",
+"desc": "IT support & computer repairs in Riversdale. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"robertson": {
+"title": "IT Support & Computer Repairs Robertson",
+"desc": "IT support & computer repairs in Robertson. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"rondebosch-east": {
+"title": "IT Support & Computer Repairs Rondebosch East",
+"desc": "IT support & computer repairs in Rondebosch East. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"rondebosch": {
+"title": "IT Support & Computer Repairs Rondebosch",
+"desc": "IT support & computer repairs in Rondebosch. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"rosebank": {
+"title": "IT Support & Computer Repairs Rosebank",
+"desc": "IT support & computer repairs in Rosebank. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"royal-ascot": {
+"title": "IT Support & Computer Repairs Royal Ascot",
+"desc": "IT support & computer repairs in Royal Ascot. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"rylands": {
+"title": "IT Support & Computer Repairs Rylands",
+"desc": "IT support & computer repairs in Rylands. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"saldanha": {
+"title": "IT Support & Computer Repairs Saldanha",
+"desc": "IT support & computer repairs in Saldanha. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"salt-river": {
+"title": "IT Support & Computer Repairs Salt River",
+"desc": "IT support & computer repairs in Salt River. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"sandbaai": {
+"title": "IT Support & Computer Repairs Sandbaai",
+"desc": "IT support & computer repairs in Sandbaai. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"scarborough": {
+"title": "IT Support & Computer Repairs Scarborough",
+"desc": "IT support & computer repairs in Scarborough. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"sea-point": {
+"title": "IT Support & Computer Repairs Sea Point",
+"desc": "IT support & computer repairs in Sea Point. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"sedgefield": {
+"title": "IT Support & Computer Repairs Sedgefield",
+"desc": "IT support & computer repairs in Sedgefield. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"simons-town": {
+"title": "IT Support & Computer Repairs Simon's Town",
+"desc": "IT support & computer repairs in Simon's Town. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"sir-lowrys-pass": {
+"title": "IT Support & Computer Repairs Sir Lowry's Pass",
+"desc": "IT support & computer repairs in Sir Lowry's Pass. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"somerset-west": {
+"title": "IT Support & Computer Repairs Somerset West",
+"desc": "IT support & computer repairs in Somerset West. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"sonstraal-heights": {
+"title": "IT Support & Computer Repairs Sonstraal Heights",
+"desc": "IT support & computer repairs in Sonstraal Heights. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"st-james": {
+"title": "IT Support & Computer Repairs St James",
+"desc": "IT support & computer repairs in St James. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"stanford": {
+"title": "IT Support & Computer Repairs Stanford",
+"desc": "IT support & computer repairs in Stanford. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"stellenbosch": {
+"title": "IT Support & Computer Repairs Stellenbosch",
+"desc": "IT support & computer repairs in Stellenbosch. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"strand": {
+"title": "IT Support & Computer Repairs Strand",
+"desc": "IT support & computer repairs in Strand. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"strandfontein": {
+"title": "IT Support & Computer Repairs Strandfontein",
+"desc": "IT support & computer repairs in Strandfontein. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"sun-valley": {
+"title": "IT Support & Computer Repairs Sun Valley",
+"desc": "IT support & computer repairs in Sun Valley. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"sunningdale": {
+"title": "IT Support & Computer Repairs Sunningdale",
+"desc": "IT support & computer repairs in Sunningdale. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"sunset-beach": {
+"title": "IT Support & Computer Repairs Sunset Beach",
+"desc": "IT support & computer repairs in Sunset Beach. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"surrey-estate": {
+"title": "IT Support & Computer Repairs Surrey Estate",
+"desc": "IT support & computer repairs in Surrey Estate. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"swellendam": {
+"title": "IT Support & Computer Repairs Swellendam",
+"desc": "IT support & computer repairs in Swellendam. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"table-view": {
+"title": "IT Support & Computer Repairs Table View",
+"desc": "IT support & computer repairs in Table View. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"tamboerskloof": {
+"title": "IT Support & Computer Repairs Tamboerskloof",
+"desc": "IT support & computer repairs in Tamboerskloof. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"thornton": {
+"title": "IT Support & Computer Repairs Thornton",
+"desc": "IT support & computer repairs in Thornton. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"three-anchor-bay": {
+"title": "IT Support & Computer Repairs Three Anchor Bay",
+"desc": "IT support & computer repairs in Three Anchor Bay. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"tokai": {
+"title": "IT Support & Computer Repairs Tokai",
+"desc": "IT support & computer repairs in Tokai. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"tulbagh": {
+"title": "IT Support & Computer Repairs Tulbagh",
+"desc": "IT support & computer repairs in Tulbagh. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"tyger-valley": {
+"title": "IT Support & Computer Repairs Tyger Valley",
+"desc": "IT support & computer repairs in Tyger Valley. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"university-estate": {
+"title": "IT Support & Computer Repairs University Estate",
+"desc": "IT support & computer repairs in University Estate. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"vanda-waterfront": {
+"title": "IT Support & Computer Repairs V&A Waterfront",
+"desc": "IT support & computer repairs in V&A Waterfront. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"vredehoek": {
+"title": "IT Support & Computer Repairs Vredehoek",
+"desc": "IT support & computer repairs in Vredehoek. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"vredenburg": {
+"title": "IT Support & Computer Repairs Vredenburg",
+"desc": "IT support & computer repairs in Vredenburg. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"welgemoed": {
+"title": "IT Support & Computer Repairs Welgemoed",
+"desc": "IT support & computer repairs in Welgemoed. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"wellington": {
+"title": "IT Support & Computer Repairs Wellington",
+"desc": "IT support & computer repairs in Wellington. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"wetton": {
+"title": "IT Support & Computer Repairs Wetton",
+"desc": "IT support & computer repairs in Wetton. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"wilderness": {
+"title": "IT Support & Computer Repairs Wilderness",
+"desc": "IT support & computer repairs in Wilderness. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"woodstock": {
+"title": "IT Support & Computer Repairs Woodstock",
+"desc": "IT support & computer repairs in Woodstock. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"worcester": {
+"title": "IT Support & Computer Repairs Worcester",
+"desc": "IT support & computer repairs in Worcester. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Remote & scheduled onsite support. WhatsApp us."
+},
+"wynberg": {
+"title": "IT Support & Computer Repairs Wynberg",
+"desc": "IT support & computer repairs in Wynberg. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+},
+"zonnebloem": {
+"title": "IT Support & Computer Repairs Zonnebloem",
+"desc": "IT support & computer repairs in Zonnebloem. Windows & Mac help, software installs, Wi-Fi, POS & CCTV. Onsite & remote support. WhatsApp us."
+}
+}
+}

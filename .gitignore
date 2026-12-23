@@ -1,0 +1,5 @@
+node_modules/
+_dev/
+dist/
+__pycache__/
+tools/
