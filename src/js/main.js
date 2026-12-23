@@ -21,12 +21,12 @@ if(!still)$$('.stretch').forEach(e=>gsap.fromTo(e,{'--w':'62%'},{'--w':'125%',ea
 /* hero */
 const hero=$('.hero');if(hero){const top=$('.top'),bs=$('.bsod'),fc=$('.face',bs),pc=$('b',bs),cv=$('canvas',hero);let T,load=0,skip=false;top.classList.add('on-blu');
  const set=v=>{load=v;hero.style.setProperty('--p',clamp(v*1.3-.12));pc.textContent=Math.round(v*100);face(fc,-1+2*clamp((v-.5)/.4));if(T)T.U.uLoad.value=v*1.1;if(v>.55){top.classList.remove('on-blu');top.classList.add('on-org')}};
- const done=()=>{hero.classList.add('done');sessionStorage.cld=1};
+ const done=()=>{hero.classList.add('done');sessionStorage.cld=1;if(T)T.U.uLoad.value=1.2};
  const seen=still||sessionStorage.cld||scrollY>200;
- const play=()=>{if(seen){set(1);done();T&&(T.U.uLoad.value=1.2);return}const o={v:0};const tl=gsap.timeline({onComplete:done});tl.to(o,{v:.22,duration:.7,ease:'steps(4)',onUpdate:()=>set(o.v)}).to(o,{v:1,duration:1.7,ease:'power2.inOut',onUpdate:()=>set(o.v)});['wheel','pointerdown','keydown','touchstart'].forEach(k=>addEventListener(k,()=>{if(!skip){skip=true;tl.timeScale(4)}},{once:true,passive:true}))};
+ const play=()=>{if(seen){set(1);done();return}const o={v:0};const tl=gsap.timeline({onComplete:done});tl.to(o,{v:.22,duration:.5,ease:'steps(4)',onUpdate:()=>set(o.v)}).to(o,{v:1,duration:1.5,ease:'power2.inOut',onUpdate:()=>set(o.v)});['wheel','pointerdown','keydown','touchstart'].forEach(k=>addEventListener(k,()=>{if(!skip){skip=true;tl.timeScale(4)}},{once:true,passive:true}))};
  face(fc,-1);
- if(gl)import('./gl.js').then(m=>m.terrain(cv,'bowl',{url:B+'assets/bowl.bin',lookY:15})).then(t=>{T=t;window.__T=t;$('.poster',hero)?.remove();if(still){set(1);done();T.still();return}see(hero,()=>T.start(),()=>T.stop());hero.addEventListener('pointermove',e=>T.pointer(e),{passive:true});gsap.to(T.st,{scroll:1,ease:'none',scrollTrigger:{trigger:hero,start:'top top',end:'bottom top',scrub:true}});play()}).catch(()=>play());
- else{cv.remove();play()}}
+ if(gl)import('./gl.js').then(m=>m.terrain(cv,'bowl',{url:B+'assets/bowl.bin',lookY:15})).then(t=>{T=t;window.__T=t;t.U.uLoad.value=hero.classList.contains('done')?1.2:load*1.1;requestAnimationFrame(()=>requestAnimationFrame(()=>$('.poster',hero)?.remove()));if(still){set(1);done();T.still();return}see(hero,()=>T.start(),()=>T.stop());hero.addEventListener('pointermove',e=>T.pointer(e),{passive:true});gsap.to(T.st,{scroll:1,ease:'none',scrollTrigger:{trigger:hero,start:'top top',end:'bottom top',scrub:true}})}).catch(()=>{});
+ else cv.remove();play()}
 /* the fix */
 const fix=$('.fix');if(fix){const pin=$('.pin',fix),li=$$('.v2 li',fix),bar=$('.v2 .bar i',fix),ck=$('.clock',fix),pcs=$$('.pct',fix);$$('.v0 .face',fix).forEach(f=>face(f,-1));
  const tm=[[0,'09:14'],[.25,'09:15'],[.5,'09:17'],[.62,'09:29'],[.7,'09:31'],[.76,'09:33']];

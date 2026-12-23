@@ -42,7 +42,7 @@ section{position:relative}.pad{padding:clamp(84px,11vw,168px) var(--gut)}
 /* hero */
 .hero{height:100svh;min-height:620px;background:var(--blu);color:#fff;overflow:hidden;--p:0}
 .hero .flood{position:absolute;inset:0;background:var(--org);clip-path:inset(0 calc(100% - var(--p)*100%) 0 0)}
-.hero canvas,.hero .poster{position:absolute;inset:0;width:100%;height:100%}.hero .poster{object-fit:cover;object-position:50% 100%}
+.hero canvas,.hero .poster{position:absolute;inset:0;width:100%;height:100%}.hero .poster{clip-path:inset(0 calc(100% - var(--p)*100%) 0 0);object-fit:cover;object-position:50% 100%}
 .hero .in{position:absolute;inset:calc(var(--bar) + 2.5vh) var(--gut) auto;color:var(--ink);--fs:min(150px,16.8vh,calc((100vw - var(--gut)*2)/7.4))}
 .hero .big{font-size:var(--fs)}
 .hero .hsub{font-weight:560;font-size:clamp(17px,1.35vw,21px);line-height:1.42;max-width:min(23em,calc(100vw - var(--gut)*2 - var(--fs)*3.75));position:absolute;left:calc(var(--fs)*3.75);bottom:calc(var(--fs)*.1)}
@@ -51,8 +51,8 @@ section{position:relative}.pad{padding:clamp(84px,11vw,168px) var(--gut)}
 .dot{width:11px;height:11px;border-radius:50%;background:#8b93bb;flex:none}.is-open .dot{background:var(--wa);animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}100%{box-shadow:0 0 0 13px rgba(37,211,102,0)}}
 .bsod{position:absolute;inset:calc(var(--bar) + 3vh) var(--gut) auto;color:#fff;pointer-events:none}.bsod .face{width:min(27vh,44vw)}.bsod p{font-size:clamp(19px,2vw,30px);font-weight:380;line-height:1.35;margin-top:1.2vh;max-width:22em}.bsod b{font-weight:380;font-variant-numeric:tabular-nums}
-.js .hero:not(.done) .in,.js .hero:not(.done) .foot{opacity:0;visibility:hidden}
-.hero .in>*,.hero .foot{transition:opacity .5s,transform .8s var(--ease)}.js .hero.done .in .hsub{animation:up .8s .25s var(--ease) backwards}.js .hero.done .foot{animation:up .8s .4s var(--ease) backwards}.js .hero.done .big span{animation:wd 1s var(--ease) backwards}.js .hero.done .big span+span{animation-delay:.12s}
+.js .hero:not(.done) .in{opacity:0;visibility:hidden;animation:cta 0s 4.5s forwards}.js .hero:not(.done) .bsod{animation:bye 0s 4.5s forwards}@keyframes cta{to{opacity:1;visibility:visible;color:#fff}}@keyframes bye{to{opacity:0}}
+.hero .in>*,.hero .foot{transition:opacity .5s,transform .8s var(--ease)}.js .hero.done .in .hsub{animation:up .8s .25s var(--ease) backwards}.js .hero.done .big span{animation:wd 1s var(--ease) backwards}.js .hero.done .big span+span{animation-delay:.12s}
 .hero.done .bsod{opacity:0;transition:opacity .25s}html:not(.js) .bsod{display:none}html:not(.js) .hero{--p:1}
 @keyframes up{from{opacity:0;transform:translateY(26px)}}@keyframes wd{from{opacity:0;font-stretch:62%}}
 .face{display:block;overflow:visible;aspect-ratio:1}.face circle{fill:currentColor}.face path{fill:none;stroke:currentColor;stroke-width:9;stroke-linecap:round}
