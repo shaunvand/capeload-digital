@@ -3829,7 +3829,7 @@ void main(){
  float land=step(.002,a.z);float k=1.-a.x/uW+(a.w-.5)*.07;float f=uLoad*1.3-.08;
  float b=smoothstep(k,k+.13,f);
  float q=floor(uT*8.);vec2 bl=floor(a.xy/vec2(7.,4.));float n=hs(bl+q*.37)*step(.45,hs(bl*1.7+floor(uT*3.)));
- float bad=.4+n*n*13.+a.w*.8;
+ float bad=.4+(n*n*13.+a.w*.8)*smoothstep(-4.,34.,a.y);
  float sea=.35+.22*sin(a.x*.35+uT*1.3)+.18*sin(a.y*.5-uT*1.7+a.x*.2);
  float good=land>.5?.3+a.z*uEx:max(.08,sea);
  float h=mix(bad,good,b)+sin(b*3.14159)*2.6*(.4+a.w);
